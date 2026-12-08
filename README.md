@@ -10,9 +10,9 @@ Download Grey-Desktop-Pal-v0.56.zip under **Assets**, extract the entire ZIP, th
 
 Previews made with the Windows app’s sprites and scene artwork.
 
-| Roaming | Creepy Edge Peek |
+| Roaming | Laser Runes |
 | --- | --- |
-| ![The Grey’s animated walk cycle above the taskbar](grey-roaming.gif) | ![The Grey peers in from the right edge of the desktop](creepy-edge-peek.png) |
+| ![The Grey’s animated walk cycle above the taskbar](grey-roaming.gif) | ![The Grey draws a row of glowing glyphs with a green laser](laser-runes.png) |
 
 | Orb Contact | UFO Joyride |
 | --- | --- |
