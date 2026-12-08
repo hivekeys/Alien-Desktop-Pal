@@ -1,6 +1,6 @@
 # Alien Desktop Pal
 
-A roaming Grey alien companion for Windows, with randomly triggered encounters and on-demand event controls.
+A roaming Grey alien companion for Windows and Android, with randomly triggered encounters and on-demand event controls.
 
 **[Download for Windows 10/11](https://github.com/hivekeys/Alien-Desktop-Pal/releases/latest)**
 
